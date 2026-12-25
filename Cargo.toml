@@ -14,7 +14,7 @@ license = "GPL-3.0"
 crate-type = ["cdylib"]
 
 [dependencies]
-xplm = "0.4.2"
+xplm = "0.5.2"
 xplm-sys = "0.5.1"
 core-foundation = "0.10.1"
 core-foundation-sys = "0.8.7"
