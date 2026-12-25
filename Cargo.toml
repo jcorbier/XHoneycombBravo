@@ -15,7 +15,7 @@ crate-type = ["cdylib"]
 
 [dependencies]
 xplm = "0.4.2"
-xplm-sys = "0.5.1"
+xplm-sys = "4.4.0"
 core-foundation = "0.10.1"
 core-foundation-sys = "0.8.7"
 serde = { version = "1.0.228", features = ["derive"] }

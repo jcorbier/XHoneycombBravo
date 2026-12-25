@@ -112,7 +112,7 @@ dependencies = [
  "serde",
  "toml",
  "xplm",
- "xplm-sys",
+ "xplm-sys 4.4.0",
 ]
 
 [[package]]
@@ -392,7 +392,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b84bd3f99182cd7b47ef9b40bd02c6a816fed5d83d8c2dd6aff39538f35ac53c"
 dependencies = [
  "thiserror",
- "xplm-sys",
+ "xplm-sys 0.5.1",
 ]
 
 [[package]]
@@ -403,3 +403,9 @@ checksum = "6fab68e40b18a07a58457d9a21718ff0eca43a37ca5069f7035c5434dc1aa5a1"
 dependencies = [
  "bindgen",
 ]
+
+[[package]]
+name = "xplm-sys"
+version = "4.4.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ff8ab89826b9376eb254f168586d8ccf7174ac643f1c2ff45ebaf75daee6d273"
